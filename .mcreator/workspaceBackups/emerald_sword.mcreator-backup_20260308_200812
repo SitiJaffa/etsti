@@ -1,0 +1,77 @@
+{
+  "mod_elements": [
+    {
+      "name": "EmeraldSword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_sword",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/emerald_sword/models/item/emerald_sword.json",
+          "src/main/java/net/mcreator/emeraldsword/item/EmeraldSwordItem.java",
+          "src/main/resources/assets/emerald_sword/items/emerald_sword.json"
+        ]
+      }
+    },
+    {
+      "name": "EmeraldSwordRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_sword_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/emerald_sword/recipe/emerald_sword_recipe.json",
+          "src/main/resources/data/emerald_sword/advancement/recipes/emerald_sword_recipe.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "ITEMS:minecraft:swords": [
+      "~CUSTOM:EmeraldSword"
+    ],
+    "ITEMS:emerald_sword:emerald_sword_repair_items": [
+      "~Items.EMERALD"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.emerald_sword.emerald_sword": "Emerald Sword",
+      "item.emerald_sword.emerald_sword.description_0": "KAkka peieru"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/emeraldsword/init/EmeraldSwordModItems.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/emeraldsword/EmeraldSwordMod.java",
+      "src/main/java/net/mcreator/emeraldsword/init/EmeraldSwordModTabs.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "emerald_sword",
+    "modName": "Emerald sword",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.8",
+    "modElementsPackage": "net.mcreator.emeraldsword"
+  },
+  "mcreatorVersion": 202500345720
+}
